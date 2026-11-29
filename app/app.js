@@ -132,7 +132,7 @@ function renderDashboard() {
   );
   drawDonut(document.getElementById('donut'), slices, 'Spent', money(t.spent));
   drawColumns(document.getElementById('trend'), history.map((h, i) => ({
-    label: h.month, value: h.spent, color: i === history.length - 1 ? '#2d5a3d' : '#cfd6c2',
+    label: h.month, value: h.spent, color: i === history.length - 1 ? '#e8a33d' : '#c3cedb',
   })));
 }
 
