@@ -22,14 +22,14 @@ export const INCOME = [
 
 // Planned monthly budget per category, in dollars.
 export const BUDGETS = [
-  { id: 'housing', label: 'Housing', planned: 1450, color: '#2d5a3d', note: 'Rent + renter insurance' },
-  { id: 'groceries', label: 'Groceries', planned: 720, color: '#c98a1b', note: 'Weekly shop, ~$180 a week' },
+  { id: 'housing', label: 'Housing', planned: 1450, color: '#1f3a5f', note: 'Rent + renter insurance' },
+  { id: 'groceries', label: 'Groceries', planned: 720, color: '#e8a33d', note: 'Weekly shop, ~$180 a week' },
   { id: 'utilities', label: 'Utilities', planned: 310, color: '#5b7d8a', note: 'Power, water, internet, phones' },
   { id: 'transport', label: 'Transport', planned: 380, color: '#a66a2e', note: 'Fuel, bus passes, car service' },
-  { id: 'kids', label: 'Kids & school', planned: 340, color: '#7fae7f', note: 'Lunches, clubs, shoes that never last' },
+  { id: 'kids', label: 'Kids & school', planned: 340, color: '#6b8f71', note: 'Lunches, clubs, shoes that never last' },
   { id: 'health', label: 'Health', planned: 210, color: '#c25e4e', note: 'Prescriptions, dentist, glasses' },
   { id: 'dining', label: 'Eating out', planned: 160, color: '#d9b45b', note: 'One pizza night a week, roughly' },
-  { id: 'fun', label: 'Fun & treats', planned: 120, color: '#4a6b4f', note: 'Movies, books, the odd takeaway coffee' },
+  { id: 'fun', label: 'Fun & treats', planned: 120, color: '#2e7d74', note: 'Movies, books, the odd takeaway coffee' },
 ];
 
 // What the household actually spent so far this month, one row each.
