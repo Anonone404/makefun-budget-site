@@ -50,11 +50,11 @@ export function drawDonut(canvas, slices, centerLabel, centerValue) {
     ctx.fill();
     ctx.globalCompositeOperation = 'source-over';
   }
-  ctx.fillStyle = '#6f6e5c';
+  ctx.fillStyle = '#6d675c';
   ctx.font = '12px system-ui, sans-serif';
   ctx.textAlign = 'center';
   ctx.fillText(centerLabel, cx, cy - 4);
-  ctx.fillStyle = '#2a3325';
+  ctx.fillStyle = '#131e2a';
   ctx.font = 'bold 20px system-ui, sans-serif';
   ctx.fillText(centerValue, cx, cy + 18);
 }
@@ -71,16 +71,16 @@ export function drawBars(canvas, items) {
   ctx.font = '13px system-ui, sans-serif';
   items.forEach((item, i) => {
     const y = i * rowHeight + 8;
-    ctx.fillStyle = '#2a3325';
+    ctx.fillStyle = '#131e2a';
     ctx.textAlign = 'left';
     ctx.textBaseline = 'middle';
     ctx.fillText(item.label, 0, y + 10);
     const barWidth = Math.max(2, (item.value / max) * barArea);
-    ctx.fillStyle = '#e9e4d2';
+    ctx.fillStyle = '#ece6d3';
     ctx.fillRect(labelWidth, y, barArea, 20);
     ctx.fillStyle = item.color;
     ctx.fillRect(labelWidth, y, barWidth, 20);
-    ctx.fillStyle = '#2a3325';
+    ctx.fillStyle = '#131e2a';
     ctx.textAlign = 'right';
     ctx.fillText(money(item.value), width, y + 10);
   });
@@ -112,9 +112,9 @@ export function drawColumns(canvas, items) {
     const y = height - padBottom - barHeight;
     ctx.fillStyle = item.color;
     ctx.fillRect(x - barWidth / 2, y, barWidth, barHeight);
-    ctx.fillStyle = '#2a3325';
+    ctx.fillStyle = '#131e2a';
     ctx.fillText(money(item.value), x, y - 11);
-    ctx.fillStyle = '#6f6e5c';
+    ctx.fillStyle = '#6d675c';
     ctx.fillText(item.label, x, height - padBottom + 11);
   });
 }
